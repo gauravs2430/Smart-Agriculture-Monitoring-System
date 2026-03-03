@@ -219,13 +219,5 @@ npm install
 npm run dev
 # Client runs on http://localhost:5173
 ```
-
 ---
 
-## 💼 Resume Summary
-
-> **Smart Agriculture Monitoring & Decision Support System** — Built a full-stack IoT simulation web app using **React.js**, **Node.js/Express.js**, and **MongoDB**. Engineered a rule-based Decision Engine that processes real-time soil sensor data (Moisture, pH, NPK, Temperature, Humidity) against scientific crop thresholds for **20+ crops** and provides instant irrigation/fertilization recommendations. Integrated a **Regional Intelligence Engine** pre-loaded with soil profiles for all **36 Indian States & UTs**, enabling hyper-local, context-aware advice. Implemented data visualization using **Chart.js** and a built-in sensor simulator for scenario testing.
-
----
-
-*Built with ❤️ for smarter, data-driven agriculture 🌱*
