@@ -221,3 +221,6 @@ npm run dev
 ```
 ---
 
+## 🚧 Project Status
+
+This project is under active development. Future improvements focus on scaling the system for large-scale agricultural datasets and enhancing recommendation accuracy through advanced decision logic and data-driven optimization.
